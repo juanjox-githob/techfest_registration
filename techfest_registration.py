@@ -33,7 +33,7 @@ else:
     print("\nTracks offered in this event:")
     print(", ".join(unique_tracks))
 
-#TASK 4 - DUPLICATE NAME DETECTION
+#TASK 4 - DUPLICATE NAME DETECTION (DONE)
 
 names_seen = set()
 duplicates = set()
