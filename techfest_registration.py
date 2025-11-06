@@ -34,3 +34,19 @@ else:
     print(", ".join(unique_tracks))
 
 #TASK 4 - DUPLICATE NAME DETECTION
+
+names_seen = set()
+duplicates = set()
+for p in participants:
+    if p['name'] in names_seen:
+        duplicates.add(p['name'])
+    else:
+        names_seen.add(p['name'])
+
+if duplicates:
+    for name in duplicates:
+        print(f"\nDuplicate name found: {name}")
+else:
+    print("\nNo duplicate name.")
+
+#TASK 5 - TRACK SUMMARY REPORT
