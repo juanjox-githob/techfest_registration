@@ -1,0 +1,36 @@
+print("Welcome to SMIT TechFest!")
+print("Event organized by Juanjo Lacson of BTCS1")
+
+#TASK 1 - REGISTRATION SETUP
+
+try:
+    participants = int(input("How many participants will register? "))
+    if participants <= 0:
+        print("Invalid Number of Participants.")
+        exit()
+except ValueError:
+    print("Invalid Input. Enter a valid number.")
+    exit()
+
+# TASK 2 - COLLECTING PARTICIPANT INFORMATION
+
+participants = []
+for i in range(participants):
+    participantname = input("Enter Participant Name: ")
+    participanttrack = input("Enter Chosen Track: ")
+    participants.append({"name": participantname, "track": participanttrack})
+
+print("\nRegistered Participants:")
+for reg, p in enumerate(participants, start=1):
+    print(f"{reg}. {p['name']} - {p['track']}")
+
+#TASK 3 - TRACK DIVERSITY REPORT
+
+unique_tracks = {p['track'] for p in participants}
+if len(unique_tracks) < 2:
+    print("\nNot enough variety in tracks")
+else:
+    print("\nTracks offered in this event:")
+    print(", ".join(unique_tracks))
+
+#TASK 4 - DUPLICATE NAME DETECTION
