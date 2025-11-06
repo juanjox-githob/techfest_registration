@@ -24,7 +24,7 @@ print("\nRegistered Participants:")
 for reg, p in enumerate(participants, start=1):
     print(f"{reg}. {p['name']} - {p['track']}")
 
-#TASK 3 - TRACK DIVERSITY REPORT
+#TASK 3 - TRACK DIVERSITY REPORT (DONE)
 
 unique_tracks = {p['track'] for p in participants}
 if len(unique_tracks) < 2:
