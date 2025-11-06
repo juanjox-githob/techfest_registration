@@ -49,7 +49,7 @@ if duplicates:
 else:
     print("\nNo duplicate name.")
 
-#TASK 5 - TRACK SUMMARY REPORT
+#TASK 5 - TRACK SUMMARY REPORT (DONE)
 
 Track_Summary = {}
 for p in participants:
